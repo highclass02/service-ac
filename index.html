@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SejukAbadi - Jasa Service AC Terpercaya</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom animation equivalent to animate-pulse-slow if needed, 
+           otherwise standard tailwind animate-pulse works */
+        .animate-pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-lucide="snowflake" class="text-blue-600 w-8 h-8"></i>
+                <span class="text-xl font-bold text-blue-900">SejukAbadi</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-blue-600">Beranda</a>
+                <a href="#services" class="hover:text-blue-600">Layanan</a>
+                <a href="#pricing" class="hover:text-blue-600">Harga</a>
+                <a href="#faq" class="hover:text-blue-600">FAQ</a>
+            </div>
+
+            <button class="hidden md:flex bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition items-center space-x-2">
+                <i data-lucide="phone" size="18"></i>
+                <span>0812-3456-7890</span>
+            </button>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-600">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 p-4 space-y-3 shadow-lg">
+            <a href="#home" class="block w-full text-left py-2 font-medium mobile-link">Beranda</a>
+            <a href="#services" class="block w-full text-left py-2 font-medium mobile-link">Layanan</a>
+            <a href="#pricing" class="block w-full text-left py-2 font-medium mobile-link">Harga</a>
+            <a href="#faq" class="block w-full text-left py-2 font-medium mobile-link">FAQ</a>
+            <button class="w-full bg-blue-600 text-white py-3 rounded-lg mt-2 flex justify-center items-center space-x-2">
+                <i data-lucide="phone" size="18"></i>
+                <span>Hubungi Kami</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-blue-600 text-white py-20 px-4">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 space-y-6">
+                <div class="inline-block bg-blue-500 text-blue-100 px-3 py-1 rounded-full text-sm font-semibold mb-2">
+                    #1 Jasa Service AC Terpercaya
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                    Kembalikan Kesejukan Udara Rumah Anda
+                </h1>
+                <p class="text-blue-100 text-lg md:pr-10">
+                    Layanan cuci, perbaikan, dan bongkar pasang AC profesional. Teknisi bersertifikat, pengerjaan rapi, dan bergaransi.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-4">
+                    <a href="#pricing" class="bg-white text-blue-600 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition shadow-lg text-center">
+                        Lihat Harga
+                    </a>
+                    <a href="#faq" class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition text-center">
+                        Tanya Dulu
+                    </a>
+                </div>
+                <div class="flex space-x-6 pt-6 text-sm text-blue-200">
+                    <div class="flex items-center space-x-1">
+                        <i data-lucide="shield" size="16"></i> <span>Bergaransi</span>
+                    </div>
+                    <div class="flex items-center space-x-1">
+                        <i data-lucide="clock" size="16"></i> <span>Tepat Waktu</span>
+                    </div>
+                    <div class="flex items-center space-x-1">
+                        <i data-lucide="map-pin" size="16"></i> <span>Jabodetabek</span>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
+                <!-- Illustration Placeholder -->
+                <div class="bg-blue-500 rounded-full p-12 md:p-20 shadow-2xl relative animate-pulse-slow">
+                    <i data-lucide="wind" class="w-32 h-32 md:w-48 md:h-48 text-white opacity-90"></i>
+                    <div class="absolute top-0 right-0 bg-white p-3 rounded-full shadow-lg">
+                        <i data-lucide="snowflake" class="text-blue-400 w-8 h-8"></i>
+                    </div>
+                    <div class="absolute bottom-0 left-0 bg-white p-3 rounded-full shadow-lg">
+                        <i data-lucide="wrench" class="text-gray-600 w-8 h-8"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Layanan Kami</h2>
+                <p class="text-gray-500 mt-2">Solusi lengkap untuk segala masalah pendingin ruangan Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-4 text-blue-600">
+                        <i data-lucide="wind" size="28"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Cuci AC Rutin</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Pembersihan menyeluruh pada unit indoor dan outdoor untuk menjaga kualitas udara dan efisiensi listrik.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-4 text-blue-600">
+                        <i data-lucide="wrench" size="28"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Perbaikan & Service</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Menangani AC tidak dingin, bocor air, mati total, hingga penggantian sparepart original.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mb-4 text-blue-600">
+                        <i data-lucide="snowflake" size="28"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Bongkar Pasang</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Jasa relokasi AC dari rumah lama ke rumah baru dengan prosedur vakum yang benar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Daftar Harga Transparan</h2>
+                <p class="text-gray-500 mt-2">Tanpa biaya tersembunyi. Bayar sesuai layanan yang Anda terima.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Item 1: Popular -->
+                <div class="relative flex flex-col bg-white rounded-2xl p-6 shadow-md border border-blue-500 transform md:-translate-y-2">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">
+                        Paling Laris
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Cuci AC Split (0.5 - 1 PK)</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">Rp 75.000</div>
+                    <ul class="space-y-3 mb-6 flex-1">
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pembersihan Filter</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pembersihan Evaporator</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pembersihan Outdoor Unit</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pengecekan Freon</li>
+                    </ul>
+                    <button class="w-full py-2 rounded-lg font-semibold transition bg-blue-600 text-white hover:bg-blue-700">
+                        Pesan Sekarang
+                    </button>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="relative flex flex-col bg-white rounded-2xl p-6 shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Cuci AC Split (1.5 - 2 PK)</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">Rp 90.000</div>
+                    <ul class="space-y-3 mb-6 flex-1">
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pembersihan Filter</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pembersihan Evaporator</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pembersihan Outdoor Unit</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pengecekan Freon</li>
+                    </ul>
+                    <button class="w-full py-2 rounded-lg font-semibold transition bg-gray-100 text-gray-800 hover:bg-gray-200">
+                        Pesan Sekarang
+                    </button>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="relative flex flex-col bg-white rounded-2xl p-6 shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Tambah Freon R32/R410</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">Rp 150.000</div>
+                    <ul class="space-y-3 mb-6 flex-1">
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pengisian Tekanan Standar</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pengecekan Kebocoran Ringan</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Garansi Pengisian 1 Bulan</li>
+                    </ul>
+                    <button class="w-full py-2 rounded-lg font-semibold transition bg-gray-100 text-gray-800 hover:bg-gray-200">
+                        Pesan Sekarang
+                    </button>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="relative flex flex-col bg-white rounded-2xl p-6 shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">Paket Bongkar Pasang</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">Rp 350.000</div>
+                    <ul class="space-y-3 mb-6 flex-1">
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Bongkar Unit Lama</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Pasang Unit Baru</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Vakum Pipa</li>
+                        <li class="flex items-start text-sm text-gray-600"><i data-lucide="check-circle" class="text-green-500 mr-2 mt-0.5 w-4 h-4 flex-shrink-0"></i> Gratis Pipa 2 Meter</li>
+                    </ul>
+                    <button class="w-full py-2 rounded-lg font-semibold transition bg-gray-100 text-gray-800 hover:bg-gray-200">
+                        Pesan Sekarang
+                    </button>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 text-sm mt-8">
+                *Harga dapat berubah sewaktu-waktu tergantung kondisi lapangan dan jenis freon.
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 px-4 bg-white">
+        <div class="container mx-auto max-w-3xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Pertanyaan Umum (FAQ)</h2>
+                <p class="text-gray-500 mt-2">Jawaban cepat untuk pertanyaan yang sering diajukan pelanggan.</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full flex justify-between items-center p-5 bg-gray-50 hover:bg-gray-100 transition text-left focus:outline-none faq-button">
+                        <span class="font-semibold text-gray-800">Berapa lama proses pengerjaan cuci AC?</span>
+                        <i data-lucide="chevron-down" class="text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden p-5 bg-white text-gray-600 leading-relaxed border-t border-gray-100 faq-answer">
+                        Untuk cuci AC standar, proses pengerjaan memakan waktu sekitar 45 hingga 60 menit per unit, tergantung tingkat kekotoran AC.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full flex justify-between items-center p-5 bg-gray-50 hover:bg-gray-100 transition text-left focus:outline-none faq-button">
+                        <span class="font-semibold text-gray-800">Apakah ada garansi setelah service?</span>
+                        <i data-lucide="chevron-down" class="text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden p-5 bg-white text-gray-600 leading-relaxed border-t border-gray-100 faq-answer">
+                        Ya, kami memberikan garansi cuci selama 14 hari (garansi bocor air) dan garansi sparepart/freon selama 30 hari.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full flex justify-between items-center p-5 bg-gray-50 hover:bg-gray-100 transition text-left focus:outline-none faq-button">
+                        <span class="font-semibold text-gray-800">Apakah melayani area di luar kota?</span>
+                        <i data-lucide="chevron-down" class="text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden p-5 bg-white text-gray-600 leading-relaxed border-t border-gray-100 faq-answer">
+                        Saat ini kami fokus melayani area Jabodetabek. Untuk area pinggiran, mungkin dikenakan biaya transportasi tambahan.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full flex justify-between items-center p-5 bg-gray-50 hover:bg-gray-100 transition text-left focus:outline-none faq-button">
+                        <span class="font-semibold text-gray-800">Tanda-tanda AC perlu ditambah freon?</span>
+                        <i data-lucide="chevron-down" class="text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden p-5 bg-white text-gray-600 leading-relaxed border-t border-gray-100 faq-answer">
+                        Biasanya jika AC tidak dingin tapi angin kencang, atau terdapat bunga es pada pipa outdoor. Namun, kami akan melakukan pengecekan tekanan terlebih dahulu sebelum menyarankan isi freon.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-blue-900 text-white py-12 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4">AC Rumah Anda Bermasalah?</h2>
+            <p class="text-blue-200 mb-8 max-w-2xl mx-auto">
+                Jangan tunggu sampai rusak parah. Hubungi kami sekarang untuk konsultasi gratis dan penjadwalan service.
+            </p>
+            <button class="bg-green-500 text-white px-8 py-3 rounded-full font-bold hover:bg-green-600 transition shadow-lg inline-flex items-center space-x-2">
+                <i data-lucide="phone" size="20"></i>
+                <span>Hubungi via WhatsApp</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 px-4 text-sm">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <div class="flex items-center space-x-2 mb-2">
+                    <i data-lucide="snowflake" class="text-blue-500 w-5 h-5"></i>
+                    <span class="text-lg font-bold text-white">SejukAbadi</span>
+                </div>
+                <p>Solusi pendingin ruangan terpercaya sejak 2024.</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white transition">Syarat & Ketentuan</a>
+                <a href="#" class="hover:text-white transition">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-white transition">Instagram</a>
+            </div>
+        </div>
+        <div class="container mx-auto text-center mt-8 pt-8 border-t border-gray-800">
+            &copy; 2026 SejukAbadi AC Service. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        let isMenuOpen = false;
+
+        menuBtn.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove('hidden');
+                // Change icon to X (handled by re-rendering or replacing innerHTML logic if needed, 
+                // but for simplicity we will just rely on the toggle or replace attribute)
+                menuIcon.setAttribute('data-lucide', 'x');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('data-lucide', 'menu');
+            }
+            lucide.createIcons(); // Re-render icons after change
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                isMenuOpen = false;
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+
+        // FAQ Accordion Logic
+        const faqButtons = document.querySelectorAll('.faq-button');
+
+        faqButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                const isExpanded = !answer.classList.contains('hidden');
+
+                // Close all others (optional - standard accordion behavior)
+                document.querySelectorAll('.faq-answer').forEach(el => el.classList.add('hidden'));
+                document.querySelectorAll('.faq-button i').forEach(el => {
+                    el.classList.remove('text-blue-600', 'rotate-180');
+                    el.classList.add('text-gray-400');
+                });
+
+                // Toggle current
+                if (!isExpanded) {
+                    answer.classList.remove('hidden');
+                    icon.classList.remove('text-gray-400');
+                    icon.classList.add('text-blue-600', 'rotate-180');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
